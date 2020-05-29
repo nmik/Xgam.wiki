@@ -10,7 +10,7 @@ This is how you can create a mask for the _Fermi_-LAT sky.
 
 
 ### Setting the configuration file:
-Let's start by taking a look the configuration file: config/config_mask.py::
+Let's start by taking a look the configuration file: config/config_mask.py:
 
     OUT_LABEL = 'Mask_weighted1_1000.fits'                                                                                                                     
 
@@ -31,11 +31,11 @@ Let's start by taking a look the configuration file: config/config_mask.py::
 Example:
 -------
 
-To run built a mask covering the Galactic plane at |b|<25 deg and the point sources of the 4FGL catalog::
+To run built a mask map (NSIDE=128) covering the Galactic plane at |b|<25 deg and the point sources of the 4FGL catalog:
 
     >>> python bin/mkmask.py -c config/config_mask.py --srcmask True --gpmask flat 
 
-To see the option availabe for bin/mkdataselection.py type::
+To see the option availabe for bin/mkdataselection.py type:
 
     >>> python bin/mkmask.py -h
 
