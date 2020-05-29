@@ -1,0 +1,1 @@
+This is how you can run an all-sky _Fermi_-LAT data selection.
