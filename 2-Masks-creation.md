@@ -38,3 +38,5 @@ To run built a mask covering the Galactic plane at |b|<25 deg and the point sour
 To see the option availabe for bin/mkdataselection.py type::
 
     >>> python bin/mkmask.py -h
+
+-----
