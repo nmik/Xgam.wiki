@@ -35,6 +35,10 @@ To run built a mask map (NSIDE=128) covering the Galactic plane at |b|<25 deg an
 
     >>> python bin/mkmask.py -c config/config_mask.py --srcmask True --gpmask flat 
 
+This will create the file with the mask map in HEALPix format:
+
+    output/fits/Mask_gp25_src4fgl.fits
+
 To see the option availabe for bin/mkdataselection.py type:
 
     >>> python bin/mkmask.py -h
