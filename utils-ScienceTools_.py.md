@@ -1,5 +1,5 @@
 **************
-Content of ScienceTools\_.py
+Content of utils/ScienceTools\_.py
 **************
 
 gtselect
