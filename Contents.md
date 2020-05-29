@@ -1,6 +1,12 @@
 Modules
 =======
-* bin/
+
+1. ## **config/**
+   * config_dataselection.py
+   * config_datafluxmaps.py
+   * config_mask.py
+
+2. ## **bin/**
    * mkdataselection.py
    * mkCMBlens.py
    * mkforeground.py
@@ -8,8 +14,16 @@ Modules
    * mksmartmask.py
    * mkmask.py
 
-* utils/
+2. ## **utils/**
+   * matplotlib_.py
+   * spline_.py
+   * logging_.py
    * ScienceTools_.py
+   * parsing_.py
+   * mkmask_.py
+   * foregroundfit_.py
+   * wbeamfunc_.py
+   * PolSpice_.py
 
 Need help?
 ==========
