@@ -1,3 +1,16 @@
+Modules
+=======
+* bin/
+   * mkdataselection.py
+   * mkCMBlens.py
+   * mkforeground.py
+   * mkdatafluxmaps.py
+   * mksmartmask.py
+   * mkmask.py
+
+* utils/
+   * ScienceTools_.py
+
 Need help?
 ==========
 Please contact:
