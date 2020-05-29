@@ -1,4 +1,0 @@
-* installation   
-* modules
-* license
-* help
