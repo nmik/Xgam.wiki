@@ -82,7 +82,7 @@ Unless you want to change some parameters that are not defined in the previous s
 ### Example:
 This is how you run the data selection defined in the configuration file:
     
-    >>> python bin/mkmask.py -c config/config_mask.py 
+    >>> python bin/mkdataselection.py-c config/config_dataselection.py 
 
 To see the option availabe for bin/mkdataselection.py type:
 
