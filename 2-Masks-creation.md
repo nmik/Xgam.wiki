@@ -10,7 +10,7 @@ This is how you can create a mask for the _Fermi_-LAT sky.
 
 
 ### Setting the configuration file:
-Let's start by taking a look the configuration file: config/config/mkmask.py::
+Let's start by taking a look the configuration file: config/config_mask.py::
 
     OUT_LABEL = 'Mask_weighted1_1000.fits'                                                                                                                     
 
