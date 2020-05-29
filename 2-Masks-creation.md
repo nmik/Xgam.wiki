@@ -12,7 +12,7 @@ This is how you can create a mask for the _Fermi_-LAT sky.
 ### Setting the configuration file:
 Let's start by taking a look the configuration file: config/config_mask.py:
 
-    OUT_LABEL = 'Mask_weighted1_1000.fits'                                                                                                                     
+    OUT_LABEL = 'Mask_gp25_src4fgl.fits'                                                                                                                     
 
     NSIDE = 128                                                                                                                                                      
     SRC_CATALOG = '/path/to/the/fermiLAT/catalog/gll_psc_v19_4FGL.fit'
