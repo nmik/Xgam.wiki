@@ -1,7 +1,7 @@
 This is how you can run an all-sky _Fermi_-LAT data selection.
 
 ### Setting the configuration file:
-Let's start by taking a look the configuration file: config/config_dataselection.py::
+Let's start by taking a look the configuration file: config/config_dataselection.py:
   
     OUT_LABEL = 'w9w50_SV_t32'
 
@@ -25,6 +25,9 @@ Let's start by taking a look the configuration file: config/config_dataselection
     HPX_MAP_ORDER = 5
     FILTER_CUT='DATA_QUAL==1&&LAT_CONFIG==1&&LAT_MODE==5&&IN_SAA!=T'+\
                '&&((ABS(ROCK_ANGLE)<52))'
+
+The rest of the configuration file contains the dictionaries with the Fermitools keywords.
+Unless you want to change some parameters that are not defined in the previous section of the configuration file, these dictionaries should not be modified.
 
     GTSELECT_DICT = {'infile': 'DEFAULT',
                  'emin': E_MIN,
