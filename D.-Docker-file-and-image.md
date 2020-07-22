@@ -70,8 +70,30 @@ Of course you can run your scripts also in the interactive session.
 
 Example: photon data are in /home/user/data/fermidata/, you can mount the volume -v /home/user/:/run_xgam/home/ and run `export P8_DATA=/run_xgam/home/data/fermidata/`. The same is valid also for other input/output folders e.g. X_OUT.
 
+To end the session, simply type:
+
+    exit
 
 ### More on Docker
 ***
 
-...
+After you exit the session, the container is no longer running, but it still exists. To list all the containers execute:
+
+    docker ps -a
+
+You can restart and stop a container with this commands:
+
+    docker restart container_id
+    docker stop container_id
+
+or if you like to have another interactive session:
+
+    docker exec -it container_id
+
+In order to remove a container no longer useful, you can type:
+
+    docker rm container_id
+
+Similarly, you can delate Docker images:
+
+    docker rmi image_id
