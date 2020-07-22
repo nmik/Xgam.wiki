@@ -23,3 +23,15 @@ We provide a Docker file that contains the instruction needed in order to build 
 The final dot is necessary. This image is tagged as "xgam" but you can choose you own tag by changing the name after the _-t_ option. The image creation will take some minutes; you will need an internet connection and 10 GB of disk space.
 
 NOTE: a repository from which you can pull a pre-built image will be established in the near future.
+
+In order to check that everything is fine simply run:
+
+`docker images
+`
+This command will return the list of your images, which should include xgam:
+`
+REPOSITORY          TAG                             IMAGE ID            CREATED             SIZE
+...
+xgam                latest                          6f1681bec903        24 hours ago        7.05GB
+...
+`
