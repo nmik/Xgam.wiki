@@ -1,6 +1,6 @@
 ### Step 1. Install Docker
-
 ***
+
 Docker is a set of platform as a service (PaaS) open source products that use OS-level virtualization to deliver software in packages called containers. Containers are isolated from one another and bundle their own software, libraries and configuration files. For more information see https://www.docker.com/resources/what-container. The elements needed to run a container are represented by a Docker image.
 
 In order to create or pull your image and run a container with the Xgam package and dependencies included you need to install the Docker suite.
@@ -13,10 +13,9 @@ Installation instruction for specific OS:
 * Windows: https://docs.docker.com/v17.09/docker-for-windows/install/
 
 ### Step 2. Create the Docker Image
-
 ***
 
-We provide a Docker file that contains the instruction needed in order to build the Xgam Docker image. The image can be created by running this command in the Dockerfile directory:
+We provide a Docker file that contains the instruction needed in order to build the Xgam Docker image. The image can be created by **running this command in the directory where the Dockerfile is present**:
 
     docker build -t xgam .
 
@@ -35,3 +34,27 @@ This command will return the list of your images, which should include xgam:
     ...
     xgam                latest                          6f1681bec903        24 hours ago        7.05GB
     ...
+
+### Step 3. Run the container and the Xgam apps
+***
+
+You can choose to run your image interactively or in background. In both ways, the Docker image needs to access files in the host file system; in order to do that you should link the folder that you wish to store your data and results to the /run_xgam/home/ container directory by mounting an appropriate volume (_-v_ option).
+
+In order to run your container in an interactive way the command is:
+
+    docker run -it -v /your_path/:/run_xgam/home/ xgam:latest
+
+A bash session from the container will replace our current local session (the Docker container is based on Ubuntu 18.04). As you can notice, we matched the /your_path/ folder with the /run_xgam/home/, and you should be able to access all its content. If you tagged your image with a different name you should just replace "latest" with your tag. You can also tag your container execution with the option `--name your_container`
+
+A brief look to the other options:
+
+    --interactive , -i  Keep STDIN open even if not attached
+    --tty         , -t  Allocate a pseudo-TTY
+    --volume      , -v  Bind mount a volume
+
+
+
+### More on Docker
+***
+
+...
