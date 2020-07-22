@@ -68,7 +68,7 @@ Of course you can run your scripts also in the interactive session.
 
 **IMPORTANT:** by default the photon and spacecraft folders are assumed to be in the /run_xgam/home/ folder. If you choose to move your data in a non-default folder for Xgam, you must always `export` the path both if you choose the interactive or the background execution (in this case you should include the export lines in the script). The folder **must** in any case be present in the mounted volume, otherwise the container cannot access it.
 
-Example: photon data are in /home/user/data/fermidata/, you can mount the volume -v /home/user/:/run_xgam/home/ and run `export P8_DATA=/run_xgam/home/data/fermidata/`. The same procedure is valid also for other input/output folders e.g. X_OUT.
+Example: photon data are in /home/user/data/fermidata/, you can mount the volume -v /home/user/:/run_xgam/home/ and run `export P8_DATA=/run_xgam/home/data/fermidata/`. The same is valid also for other input/output folders e.g. X_OUT.
 
 
 ### More on Docker
