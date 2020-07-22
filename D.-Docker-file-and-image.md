@@ -64,6 +64,14 @@ We provided an example with the `bash_script.sh` file:
 
     #!/bin/bash
 
+    python /run_xgam/Xgam/bin/mkdataselection.py --config=/run_xgam/home/CONFIG/config_dataselection.py
+
+    python /run_xgam/Xgam/bin/mkforeground.py --infile=/run_xgam/Xgam/fits/gll_iem_v07.fits --nsideout=1024
+
+    python /run_xgam/Xgam/bin/mksmartmask.py --config=/run_xgam/home/CONFIG/config_datafluxmaps.py --srccat=/run_xgam/Xgam/fits/gll_psc_v20.fit --srcextcat=/run_xgam/Xgam/fits/gll_psc_v20.fit --irfs=P8R3_SOURCEVETO_V2 --evtype=3 --ltfile=/run_xgam/home/output/output_gtltcube/tag_outofltcube.fits --outflabel=tag
+
+    python /run_xgam/Xgam/bin/mkdatafluxmaps.py --config=/run_xgam/home/CONFIG/config_datafluxmaps.py
+
 Of course you can run your scripts also in the interactive session.
 
 **IMPORTANT:** by default the photon and spacecraft folders are assumed to be in the /run_xgam/home/ folder. If you choose to move your data in a non-default folder for Xgam, you must always `export` the path both if you choose the interactive or the background execution (in this case you should include the export lines in the script). The folder **must** in any case be present in the mounted volume, otherwise the container cannot access it.
@@ -94,6 +102,6 @@ In order to remove a container no longer useful, you can type:
 
     docker rm container_id
 
-Similarly, you can delate Docker images:
+Similarly, you can delete Docker images:
 
     docker rmi image_id
