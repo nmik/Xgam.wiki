@@ -17,7 +17,9 @@ Installation instruction for specific OS:
 ***
 
 We provide a Docker file that contains the instruction needed in order to build the Xgam Docker image. The image can be created by running this command in the Dockerfile directory:
+
 `docker build -t xgam .`
+
 The final dot is necessary. This image is tagged as "xgam" but you can choose you own tag by changing the name after the _-t_ option. The image creation will take some minutes; you will need an internet connection and 10 GB of disk space.
 
 NOTE: a repository from which you can pull a pre-built image will be established in the near future.
