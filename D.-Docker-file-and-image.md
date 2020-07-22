@@ -15,7 +15,7 @@ Installation instruction for specific OS:
 ### Step 2. Create the Docker Image
 ***
 
-We provide a Docker file that contains the instruction needed in order to build the Xgam Docker image. The image can be created by **running this command in the directory where the Dockerfile is present**:
+We provide a Docker file that contains the instruction needed in order to build the Xgam Docker image. The image can be created by opening the terminal and **running this command in the directory where the Dockerfile is present**:
 
     docker build -t xgam .
 
@@ -44,7 +44,7 @@ In order to run your container in an interactive way the command is:
 
     docker run -it -v /your_path/:/run_xgam/home/ xgam:latest
 
-A bash session from the container will replace our current local session (the Docker container is based on Ubuntu 18.04). As you can notice, we matched the /your_path/ folder with the /run_xgam/home/, and you should be able to access all its content. If you tagged your image with a different name you should just replace "latest" with your tag. You can also tag your container execution with the option `--name your_container`
+A bash session from the container will replace your current local session (the Docker container is based on Ubuntu 18.04). As you can notice,   the /your_path/ folder is matched with the /run_xgam/home/, and you should be able to access all its content. If you tagged your image with a different name you should just replace "xgam:latest" with your tag. You can also tag your container execution with the option `--name your_container`
 
 A brief look to the other options:
 
