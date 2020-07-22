@@ -24,7 +24,7 @@ The final dot is necessary. This image is tagged as "xgam" but you can choose yo
 
 NOTE: a repository from which you can pull a pre-built image will be established in the near future.
 
-In order to check that everything is fine simply run:
+In order to check that everything is fine, you can simply run:
 
     docker images
 
