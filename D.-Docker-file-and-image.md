@@ -65,6 +65,8 @@ We provided an example with the `bash_script.sh` file:
     #!/bin/bash
 
 Of course you can run your scripts also in the interactive session.
+**IMPORTANT:** if you choose to move your data in a non-default folder for Xgam, you must always `export` the path both if you choose the interactive or the background execution (in this case you should include the export lines in the script). The folder **must** in any case be present in the mounted volume, otherwise the container cannot access it.
+
 
 ### More on Docker
 ***
