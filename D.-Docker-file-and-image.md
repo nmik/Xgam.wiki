@@ -12,7 +12,7 @@ Installation instruction for specific OS:
 * Mac: https://docs.docker.com/docker-for-mac/install/
 * Windows: https://docs.docker.com/v17.09/docker-for-windows/install/
 
-**Step 2. Create Image**
+**Step 2. Create the Docker Image**
 
 ***
 
