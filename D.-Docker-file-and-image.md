@@ -52,7 +52,19 @@ A brief look to the other options:
     --tty         , -t  Allocate a pseudo-TTY
     --volume      , -v  Bind mount a volume
 
+Now you are able to run the Xgam apps in the /run_xgam/ folder by typing for example:
 
+    python /run_xgam/Xgam/bin/mkdataselection.py --config=/run_xgam/CONFIG/your_config.py
+
+Alternatively you can run your container non-interactively by dropping the _-it_ option. In this case you should pass some script to be executed by the container. The script must be present in the mounted volume and must be linked with the path within the Docker container. You can write for instance a simple data selection pipeline:
+
+    docker run -v /your_path/:/run_xgam/home/ xgam:latest /run_xgam/home/bash_script.sh
+
+We provided an example with the `bash_script.sh` file:
+
+    #!/bin/bash
+
+Of course you can run your scripts also in the interactive session.
 
 ### More on Docker
 ***
