@@ -28,13 +28,12 @@ In order to check that everything is fine simply run:
 
 `docker images
 `
+
 This command will return the list of your images, which should include xgam:
+
 `
-REPOSITORY          TAG                             IMAGE ID            CREATED             SIZE
-
-...
-
-xgam                latest                          6f1681bec903        24 hours ago        7.05GB
-
+REPOSITORY          TAG                             IMAGE ID            CREATED             SIZE\
+...\
+xgam                latest                          6f1681bec903        24 hours ago        7.05GB\
 ...
 `
