@@ -8,7 +8,6 @@ Modules
 
 2. ## **bin/**
    * mkdataselection.py
-   * mkCMBlens.py
    * mkforeground.py
    * mkdatafluxmaps.py
    * mksmartmask.py
