@@ -10,7 +10,7 @@ This is how you can create a mask for the _Fermi_-LAT sky.
   * produce a set of masks for your analysis using the datafluxmap config file
 
 ## Single Mask
--------
+
 ### Setting the configuration file:
 Let's start by taking a look the configuration file: config/config_mask.py:
 
@@ -45,4 +45,3 @@ To see the option availabe for bin/mkdataselection.py type:
     >>> python bin/mkmask.py -h
 
 ## Smart Mask
------
