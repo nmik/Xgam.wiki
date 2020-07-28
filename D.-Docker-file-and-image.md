@@ -38,9 +38,9 @@ This command will return the list of your images, which should include xgam:
 ### Step 3. Run the container and the Xgam apps
 ***
 
-You can choose to run your image interactively or in background. In both ways, the Docker image needs to access files in the host file system; in order to do that you should link the folder that you wish to store your data and results to the /run_xgam/home/ container directory by mounting an appropriate volume (_-v_ option).
+You can choose to run your image interactively or in background. In both ways, the Docker image needs to access files in the host file system; in order to do that you should link the folder where you wish to store your data and results to the /run_xgam/home/ container directory by mounting an appropriate volume (_-v_ option).
 
-In order to run your container in an interactive way the command is:
+In order to run your container in an interactive session the command is:
 
     docker run -it -v /your_path/:/run_xgam/home/ xgam:latest
 
