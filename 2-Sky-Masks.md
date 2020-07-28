@@ -7,8 +7,10 @@ This is how you can create a mask for the _Fermi_-LAT sky.
   * mask the Southern Hemisphere (below a given B)
   * mask the Northern Hemisphere (above a given B)
   * mask the point sources of a given _Fermi_-LAT source catalog with a radius defined according to the LAT point spread function (at the energy given in the configuration file) and each source brightness.
+  * produce a set of masks for your analysis using the datafluxmap config file
 
-
+## Single Mask
+-------
 ### Setting the configuration file:
 Let's start by taking a look the configuration file: config/config_mask.py:
 
@@ -28,8 +30,7 @@ Let's start by taking a look the configuration file: config/config_mask.py:
     NORTH_LAT = 80 # mask above this latitude 
     SOUTH_LAT = -2 # mask below this latitude
 
-Example:
--------
+### Example:
 
 To run built a mask map (NSIDE=128) covering the Galactic plane at |b|<25 deg and the point sources of the 4FGL catalog:
 
@@ -43,4 +44,5 @@ To see the option availabe for bin/mkdataselection.py type:
 
     >>> python bin/mkmask.py -h
 
+## Smart Mask
 -----
