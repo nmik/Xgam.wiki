@@ -73,6 +73,7 @@ The details of the file will be explained in the dedicated section. The importan
 * `MASK_LABEL` i.e. the output label
 
 You can run the app by typing:
+
     python bin/mksmartmask.py -c config/config_datafluxmaps.py --srccat=fits/gll_psc_v20.fit --srcextcat=fits/gll_psc_v20.fit --irfs=P8R3_SOURCEVETO_V2 --evtype=3 --ltfile=output/output_gtltcube/TEST_outofltcube.fits
 
 In this example we used the 4FGL catalog of sources provided by the Fermi-LAT collaboration in order to mask both point and extended sources. A Galactic plane cut of 25 deg will be applied by default. If you already have a psf file you can pass as an option, otherwise the app will try to build it.
