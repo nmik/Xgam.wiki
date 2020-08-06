@@ -80,4 +80,5 @@ In this example we used the 4FGL catalog of sources provided by the Fermi-LAT co
 Note in the former case that you have to provide the IRFs function and the event type in order to be consistent with your data selection; you have also to provide the ltcube file(s) (it can be a list of files as a .txt/.dat format) resulting from your data selection.
 
 To see all the options available type:
+
     >>> python bin/mksmartmask.py -h
