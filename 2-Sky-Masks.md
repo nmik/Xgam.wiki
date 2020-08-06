@@ -74,10 +74,11 @@ The details of the file will be explained in the dedicated section. The importan
 
 You can run the app by typing:
 
-    python bin/mksmartmask.py -c config/config_datafluxmaps.py --srccat=fits/gll_psc_v20.fit --srcextcat=fits/gll_psc_v20.fit --irfs=P8R3_SOURCEVETO_V2 --evtype=3 --ltfile=output/output_gtltcube/TEST_outofltcube.fits
+    python bin/mksmartmask.py -c config/config_datafluxmaps.py --srccat=fits/gll_psc_v20.fit --srcextcat=fits/gll_psc_v20.fit --irfs=P8R3_SOURCEVETO_V2 --evtype=3 --ltfile=output_gtltcube/TEST_outofltcube.fits
 
 In this example we used the 4FGL catalog of sources provided by the Fermi-LAT collaboration in order to mask both point and extended sources. A Galactic plane cut of 25 deg will be applied by default. If you already have a psf file you can pass it as an option, otherwise the app will try to build the PSF file.
 Note that in the second case you have to provide the IRFs and the event type in order to be consistent with your data selection; you have also to provide the ltcube file(s) (it can be a list of files as a .txt/.dat format) resulting from your data selection.
+NSIDE and Galactic plane cut of the output maps can be changed as an option.
 
 To see all the options available type:
 
