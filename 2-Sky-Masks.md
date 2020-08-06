@@ -1,5 +1,7 @@
 This is how you can create a mask for the _Fermi_-LAT sky.
 
+The masks are created... (TO BE COMPLETED!)
+
 ### What you can do:
   * mask the Galactic plane below B and above -B, B being the Galactic latitude.
   * mask the point sources of a given _Fermi_-LAT source catalog with a disc of fixed radius.
@@ -45,3 +47,36 @@ To see the option availabe for bin/mkdataselection.py type:
     >>> python bin/mkmask.py -h
 
 ## Smart Mask
+
+Suppose you wish to run an analysis on several energy bins; you can exploit the same configuration file of the app datafluxmaps (created for rebinning your data selection and perform foreground subtraction) in order to prepare a set of masks that will be consistent with your data restyling.
+
+The config file should have this form:
+
+    IN_LABELS_LIST = ['w9w50_SV_t56', 'w51w100_SV_t56']
+    OUT_LABEL = '100weeks_SV_t56'
+
+    FORE_LABEL = 'glliemv07'
+    FORE_FILES_LIST = 'output/fits/gll_iem_v07_hp512_list.txt' 
+    IGRB_FILE = os.path.join(X_OUT, 'data/iso_P8R3_SOURCEVETO_V2_v1.txt')
+    BINCALC = 'CENTER' #CENTER or EDGE, according to the data selection
+
+    BINNING_LABEL = '2binsTEST'
+    MICRO_BINS_FILE = os.path.join(X_OUT, 'ebinning.fits') # Created when mkdataselection.py is run 
+    MACRO_BINS = [(27,32),(33, 38)]
+
+    MASK_FILE = os.path.join(X_OUT, 'fits/Mask_gp25_src4fgl.fits')
+    MASK_LABEL = 'mymask'
+
+The details of the file will be explained in the dedicated section. The important parameters are
+* `MICRO_BINS_FILE` that is the same binning file of your data selection
+* `MACRO_BINS` that is the rebinning bounds (the energy at which the mask will be computed is the logarithmic average of the bin bounds)
+* `MASK_LABEL` i.e. the output label
+
+You can run the app by typing:
+    python bin/mksmartmask.py -c config/config_datafluxmaps.py --srccat=fits/gll_psc_v20.fit --srcextcat=fits/gll_psc_v20.fit --irfs=P8R3_SOURCEVETO_V2 --evtype=3 --ltfile=output/output_gtltcube/TEST_outofltcube.fits
+
+In this example we used the 4FGL catalog of sources provided by the Fermi-LAT collaboration in order to mask both point and extended sources. A Galactic plane cut of 25 deg will be applied by default. If you already have a psf file you can pass as an option, otherwise the app will try to build it.
+Note in the former case that you have to provide the IRFs function and the event type in order to be consistent with your data selection; you have also to provide the ltcube file(s) (it can be a list of files as a .txt/.dat format) resulting from your data selection.
+
+To see all the options available type:
+    >>> python bin/mksmartmask.py -h
