@@ -39,7 +39,7 @@ all the main parameters related to the run.
 
 ## Setting the configuration file:
 
-Let's start by taking a look the configuration file: config/config_mask.py:
+Let's start by taking a look the configuration file: config/config_datafluxmaps.py:
 
     IN_LABELS_LIST = ['w9w50_SV_t56', 'w51w100_SV_t56']
     OUT_LABEL = '100weeks_SV_t56'
@@ -54,9 +54,8 @@ Let's start by taking a look the configuration file: config/config_mask.py:
     MICRO_BINS_FILE = os.path.join(X_OUT, 'ebinning.fits') # Created when mkdataselection.py is run 
     MACRO_BINS = [(27,32),(33, 38)]
 
-    MASK_FILE = os.path.join(X_OUT, 'fits/Mask_gp25_src4fgl.fits')  # 'None' if no mask is needed
-    MASK_LABEL = 'mymask'
-
+    MASK_FILE = os.path.join(X_OUT, 'fits/Mask_gp25_src4fgl.fits')  #list of .fits files or .txt/.dat file containing the list of mask files; 'None' if no mask is needed
+    MASK_LABEL = 'mymask' # label used when creating the mask
 
 Example:
 -------
