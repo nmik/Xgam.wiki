@@ -85,6 +85,6 @@ if you want to overwrite the output file:
 
     >>> python bin/mkcrosscorrelation.py -c config/config_crosscorrelation.py --overwrite True
 
-**ATT: the previous command would only overwrite the .txt output file with the binned APS. If you want PolSpice to re-run the crosscorrelation you need to delete the PolSpice product in the `output/output_pol` folder!**
+**ATT: the previous command will overwrite only the .txt output file with the binned APS. If you want PolSpice to re-run the crosscorrelation you need to delete the PolSpice product in the `output/output_pol` folder!**
 
 ------
