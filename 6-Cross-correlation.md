@@ -8,14 +8,19 @@ Fist of all declare the list of gamma-ray maps you want to cross correlate:
     FERMI_MAPS_LIST = [os.path.join(X_OUT, 'output_flux/10years_SV_t56_gp25src4fgl_glliemv07_flux_524-1000.fits'),
 		           os.path.join(X_OUT, 'output_flux/10years_SV_t56_gp25src4fgl_glliemv07_flux_1000-1737.fits')]      
   
+
+
 Then select the associated masks. The masks have to be a list of .fits objects, either a single mask in the list or a number of masks equal to the number of maps provided in `FERMI_MAPS_LIST`:
 
     FERMI_MASKS_LIST = os.path.join(X_OUT,'fits/Mask_list.txt')
+
+
 
 Then provide the Wbeam file previously generated with bin/mkwbeamFermiLAT.py (see [Sec. 5](https://github.com/nmik/Xgam/wiki/5-Beam-Window-Finctions)):
 					
     FERMI_WBEAM_MATRIX = os.path.join(X_OUT, 'P8R3_SOURCEVETO_V2_evt56_Wbeam.txt') # or None if you don't want to apply the PSF correction
     GAMMA = 2.3 #index of the power law assumed to compute the integral of the Wbeam in the energy bin
+
 
 
 The second section is dedicated to the other probe you want to cross-correlate with the gamma-ray maps.
@@ -30,6 +35,8 @@ Again you need to provide a list of maps and masks (in the future the possibilit
     LSS_TRACER_MASK_LIST = ['output/fits/mask_lens_hp512.fits']
 
     LSS_TRACER_WBEAM_LIST = None
+
+
 
 
 Last section is to set the APS parameters (namely the maximum multipole you want PolSpice to compute, and the binning in multipoles).
