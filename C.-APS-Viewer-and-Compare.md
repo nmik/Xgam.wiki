@@ -16,7 +16,7 @@ You can also compare the content of two cross-correlation output files by runnin
 
 You can run `python bin/APScompare.py -h` for more details about the options.
 
-**ATT: This will work only if the two files have the same number of APS stored. **
+**ATT: This will work only if the two files have the same number of APS stored.**
 
 
 ------
